@@ -1,0 +1,3 @@
+- [x] Proyecto FastAPI básico creado con estructura modular y routers.
+- [x] main.py, routers/example_router.py, requirements.txt y README.md generados.
+- [x] Estructura lista para instalar dependencias y ejecutar el servidor.

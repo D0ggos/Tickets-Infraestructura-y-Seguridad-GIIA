@@ -1,0 +1,1 @@
+python3 backend/fastapi/scripts/add_user.py --full-name "Pedro Pablo Muñoz Solano" --email ppmsolano@gmail.com --password test123 --role cell_member --approve
